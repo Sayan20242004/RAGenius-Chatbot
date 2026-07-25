@@ -1,0 +1,29 @@
+services:
+
+  backend:
+    build:
+      context: ./server
+
+    container_name: ragenius-backend
+
+    ports:
+      - "5000:5000"
+
+    env_file:
+      - ./server/.env
+
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./client
+
+    container_name: ragenius-frontend
+
+    ports:
+      - "80:80"
+
+    depends_on:
+      - backend
+
+    restart: unless-stopped

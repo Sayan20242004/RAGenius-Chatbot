@@ -1,0 +1,37 @@
+# Node
+**/node_modules/
+npm-debug.log*
+
+# Environment files
+**/.env
+**/.env.*
+
+# Build
+**/dist/
+**/build/
+
+# Logs
+*.log
+
+# Uploads
+server/uploads/
+
+# Python
+python-service/__pycache__/
+python-service/*.pyc
+python-service/.venv/
+python-service/venv/
+
+# Chroma DB
+python-service/chroma_db/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Docker
+*.tar

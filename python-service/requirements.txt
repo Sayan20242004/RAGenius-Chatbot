@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+rank-bm25
+chromadb
+sentence-transformers
+pymupdf
+docx2txt
+requests
